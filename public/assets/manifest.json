@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "dracoDecoderPath": "https://www.gstatic.com/draco/versioned/decoders/1.5.7/",
+  "assets": {
+    "hero": {
+      "id": "hero",
+      "file": "/assets/minimalist_laptop_rig.glb",
+      "purpose": "Arrival & exploded hardware assembly",
+      "groups": [
+        "lid_display",
+        "keyboard_deck",
+        "thermal_assembly",
+        "storage_bay",
+        "mainboard_pcb",
+        "laptop_rig"
+      ]
+    },
+    "pcb": {
+      "id": "pcb",
+      "file": "/assets/custom_pcb_die_rig.glb",
+      "purpose": "About / hardware & systems macro pass",
+      "groups": [
+        "substrate_base",
+        "smd_components",
+        "bus_traces",
+        "die_core",
+        "pcb_artifact_rig"
+      ]
+    },
+    "switch": {
+      "id": "switch",
+      "file": "/assets/switch_keycap_rig.glb",
+      "purpose": "Craft / tactile mechanical switch micro-beat",
+      "groups": [
+        "keycap_shell",
+        "stem_cross",
+        "upper_housing",
+        "coil_spring",
+        "bottom_housing",
+        "mechanical_switch_rig"
+      ]
+    },
+    "project_01": {
+      "id": "project_01",
+      "file": "/assets/project_slot_01_mobile_stack.glb",
+      "purpose": "Featured project slot 01",
+      "groups": [
+        "device_frame",
+        "ui_layer_01",
+        "ui_layer_02",
+        "node_ring",
+        "PROJECT_SLOT_01"
+      ]
+    },
+    "project_02": {
+      "id": "project_02",
+      "file": "/assets/project_slot_02_viewport_monolith.glb",
+      "purpose": "Featured project slot 02",
+      "groups": [
+        "viewport_frame",
+        "tab_back",
+        "tab_mid",
+        "tab_front",
+        "PROJECT_SLOT_02"
+      ]
+    },
+    "project_03": {
+      "id": "project_03",
+      "file": "/assets/project_slot_03_crypto_core.glb",
+      "purpose": "Featured project slot 03",
+      "groups": [
+        "outer_cage",
+        "ring_a",
+        "ring_b",
+        "inner_core",
+        "PROJECT_SLOT_03"
+      ]
+    },
+    "satellite": {
+      "id": "satellite",
+      "file": "/assets/orbital_satellite_rig.glb",
+      "purpose": "Systems bridge transition",
+      "groups": [
+        "bus_body",
+        "solar_wings_left",
+        "solar_wings_right",
+        "dish_array",
+        "beacon_emitter",
+        "orbital_satellite_rig"
+      ]
+    },
+    "nfc_card": {
+      "id": "nfc_card",
+      "file": "/assets/nfc_desk_card_rig.glb",
+      "purpose": "Footer interactive contact token",
+      "groups": [
+        "card_body",
+        "card_back",
+        "nfc_desk_card_rig"
+      ]
+    }
+  }
+}
